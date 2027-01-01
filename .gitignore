@@ -1,0 +1,23 @@
+
+# Database credentials
+config/db.php
+
+# Dependencies
+node_modules/
+react-app/node_modules/
+
+# Build files
+react-app/dist/
+
+# Environment files
+.env
+.env.*
+
+# Private uploaded files
+uploads/*
+!uploads/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
+test-connection.php
